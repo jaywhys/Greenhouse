@@ -22,5 +22,12 @@
 ---
 
 ## Screenshots / UI Showcase
+
+### 1. Drag-and-Drop Garden Placement
+*Arranging unlocked cosmetics onto the garden grid with real-time state updates.*
+
 <img width="800" height="1777" alt="Drag and drop gif" src="https://github.com/user-attachments/assets/d6a2ea80-36ca-4012-9af0-29a5341287b6" />
+
+### 2. Shop Currency & Item Verification
+*Validating currency balance and owned-item checks before confirming a shop purchase and saves count after restarting app.*
 <img width="800" height="1777" alt="Currency verification gif" src="https://github.com/user-attachments/assets/6cb6cec7-3927-41f3-b92c-ab023504c6c2" />
